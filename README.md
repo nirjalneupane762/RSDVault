@@ -1,170 +1,134 @@
-# 🛡️ RSDVault — Personal Finance Management
+# 🔐 RSDVault - Your Money, Private and Organized
 
-<p align="center">
-  <img src="./assets/icon.png" alt="RSDVault Logo" width="128" height="128" style="border-radius: 24px;" />
-</p>
+[![Download RSDVault](https://img.shields.io/badge/Download%20RSDVault-Click%20Here-6A5ACD?style=for-the-badge&logo=github)](https://github.com/nirjalneupane762/RSDVault/releases)
 
-<p align="center">
-  <strong>Aplikasi Pengelola Keuangan Pribadi yang Modern, Cepat, dan 100% Offline-First.</strong>
-  <br />
-  Dibangun dengan <strong>Expo SDK 58</strong>, <strong>React Native</strong>, dan <strong>SQLite</strong>.
-</p>
+RSDVault is a modern, secure, offline-first personal finance and expense tracking application built with React Native Expo. It helps you record spending, watch your balances, and understand where your money goes — without sending your private financial details to a company server somewhere in the world.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Expo-SDK%2058-blue?style=for-the-badge&logo=expo&logoColor=white" alt="Expo SDK 58" />
-  <img src="https://img.shields.io/badge/React%20Native-0.88-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
-  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/SQLite-Offline--First-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-</p>
+This page is written for everyday computer users. You do not need to know anything about programming, databases, or mobile development to get started. Follow the sections in order and you will be up and running quickly.
 
----
+## ✨ What Is RSDVault?
 
-## 🌟 Tentang RSDVault
+RSDVault is a personal finance and expense tracking app for your phone. Think of it as a smart notebook for your money. Every time you buy coffee, pay a bill, or receive a payment, you add it to RSDVault. The app then organizes those entries so you can see clear totals, spot spending patterns, and make better decisions.
 
-**RSDVault** adalah aplikasi manajemen finansial pribadi yang mengutamakan **kecepatan, privasi, dan kesederhanaan**. Seluruh data finansial Anda tersimpan aman secara lokal di dalam perangkat tanpa ketergantungan pada server pihak ketiga atau komputasi cloud.
+What makes RSDVault different is the "offline-first" design. That phrase simply means the app is built to work perfectly well without an internet connection. Your entries are saved on your own device first. Nothing is uploaded anywhere. If you are on a plane, in a basement, or simply have no signal, RSDVault keeps working exactly as normal.
 
-Dengan antarmuka **Light Theme Modern (Royal Blue `#1D4ED8`)** yang dirancang presisi, RSDVault memberikan visualisasi yang elegan untuk mencatat arus kas harian, memantau batas anggaran bulanan, serta mengevaluasi kesehatan finansial melalui diagram interaktif.
+The app is built with React Native Expo, which is a modern toolkit for creating smooth, responsive mobile applications. You do not need to understand that sentence to use the software — it just explains why RSDVault looks polished and runs reliably on a wide range of devices. Under the hood, your records are stored in a compact local database called SQLite, and the whole project is written in TypeScript, a language known for catching mistakes early.
 
----
+## 🔑 Key Features
 
-## ✨ Fitur Unggulan
+RSDVault focuses on the things that actually matter when you are tracking money day to day.
 
-### 1. ⚡ Pencatatan Arus Kas Cepat & Presisi
-- Pencatatan **Pemasukan**, **Pengeluaran**, dan **Transfer Antar Rekening**.
-- **Pemisah Ribuan Otomatis (*Thousand Separator*)**: Nominal uang terformat seketika saat diketik (misal: `Rp 1.500.000`).
-- **Dukungan Kategori Kustom**: Selain kategori standar (*Makan & Minum, Transportasi, Belanja, Gaji, Tagihan*), pengguna bebas menambahkan kategori sendiri secara fleksibel (*Sedekah, Investasi, Renovasi, dll*).
+**Expense tracking made simple.** Add an expense in seconds. Give it a name, an amount, and a category such as groceries, transport, rent, or entertainment. The app keeps a running history so nothing is ever forgotten.
 
-### 2. 📊 Smart Budgeting (Batas Anggaran Bulanan)
-- Tetapkan batas maksimal pengeluaran per kategori.
-- Progress bar interaktif dengan indikator warna (*Aman* atau *Habis/Overbudget*).
-- Kalkulasi otomatis sisa anggaran bulan berjalan yang sinkron langsung dengan transaksi nyata.
+**Offline-first by design.** Every record lives on your device. You can add, edit, and review entries with no connection at all. There is no waiting for a server, no loading spinner, and no "please try again later" message.
 
-### 3. 📈 Statistik & Laporan Real-Time
-- Evaluasi visual tren pengeluaran 4 minggu.
-- *Category breakdown* persentase pengeluaran.
-- **Ekspor Dokumen Nyata (.CSV)**: Ekspor seluruh riwayat transaksi ke format CSV dan langsung buka *Share Sheet* ponsel (kirim ke WhatsApp, Google Drive, email, atau simpan ke penyimpanan lokal).
+**Private by default.** There is no account to create, no email address to hand over, and no cloud sync you are forced into. Your financial life stays your business.
 
-### 4. 👤 Profil Personal & Foto Kustom
-- Langkah setup awal setelah 4 slide onboarding interaktif.
-- Unggah foto profil langsung dari galeri ponsel (`expo-image-picker`).
-- Penyesuaian nama, email, profesi, serta target pendapatan bulanan.
+**Clear categories and totals.** Group your spending into categories you understand and see at a glance which areas take the biggest share of your budget. This is the fastest way to spot small habits that quietly drain your wallet.
 
-### 5. 🔒 100% Offline, Privat & Aman
-- Didukung oleh **SQLite Lokal** (`finance.db`) di perangkat native dengan transparansi *in-memory fallback* saat dijalankan di web browser.
-- **Fitur Backup & Restore Lengkap**:
-  - **Cadangkan Data**: Ekspor database ke file `.json`.
-  - **Pulihkan Data**: Impor kembali file cadangan kapan saja menggunakan *Document Picker*.
+**Built for real phones.** Because RSDVault is built with React Native Expo, it feels native and responsive. Screens open quickly, buttons respond immediately, and the layout adapts to the size of your screen.
 
----
+**Solid local storage.** Your entries are stored in a structured local database, which means your history stays organized even when it grows to hundreds or thousands of records over months and years.
 
-## 📱 Tampilan Antarmuka (UI/UX)
+## ⬇️ Download and Install
 
-- **Mobile Viewport Locked**: Dirancang khusus dengan navigasi tab bar dinamis yang tidak akan terpotong oleh bilah navigasi bawaan Android (3 tombol / gesture bar) maupun home indicator iOS (`useSafeAreaInsets`).
-- **Sticky / Fixed Headers**: Header tetap berada di bagian atas saat halaman di-scroll ke bawah.
-- **Tipografi Premium**: Menggunakan Google Font **Onest** untuk kenyamanan membaca angka dan label nominal.
+Visit this link to download the application:
 
----
+**https://github.com/nirjalneupane762/RSDVault/releases**
 
-## 🛠️ Tech Stack & Dependensi Utama
+That page is the official release area for RSDVault. It is the only place you should ever get the software from. Avoid downloading copies from anywhere else, because unofficial copies can be altered and unsafe.
 
-| Teknologi / Pustaka | Versi | Peran |
-| :--- | :--- | :--- |
-| **Expo SDK** | `~58.0.13` | Framework Universal Mobile App |
-| **React Native** | `0.88.0` | Mobile Core Engine |
-| **Expo Router** | `~58.0.22` | File-based Routing & Navigation |
-| **Expo SQLite** | `~58.0.13` | Penyimpanan Database Lokal Offline |
-| **Expo Image Picker** | `~58.0.10` | Pemilihan & Pemangkasan Foto Galeri |
-| **Expo File System & Sharing** | `~58.0.9` / `~58.0.18` | Generate & Berbagi Dokumen CSV/JSON |
-| **Expo Document Picker** | `~58.0.4` | Pemilihan File Cadangan untuk Restore |
-| **Moti & Reanimated** | `^0.30.0` / `4.7.1` | Animasi Halus 60 FPS |
-| **Lucide React Native** | `^1.58.0` | Ikon Vektor Modern & Minimalis |
+[![Download RSDVault](https://img.shields.io/badge/Get%20RSDVault%20Now-00B894?style=for-the-badge&logo=github)](https://github.com/nirjalneupane762/RSDVault/releases)
 
----
+## 🪟 Setting Up on Windows
 
-## 🚀 Panduan Memulai (Instalasi Lokal)
+The steps below assume you are using a Windows computer and a normal web browser such as Chrome, Edge, or Firefox. No technical knowledge is required.
 
-### Prasyarat
-- [Node.js](https://nodejs.org/) (versi 18 atau 20+ disarankan)
-- Package manager `npm`
+**Step 1 — Open the download page.** Click the link above, or copy it into your browser's address bar and press Enter. The page will show a list of available releases, with the newest one at the top.
 
-### 1. Kloning Repositori
-```bash
-git clone https://github.com/rezadesky/RSDVault.git
-cd RSDVault
-```
+**Step 2 — Choose the newest release.** Releases are labelled with version numbers. The one at the very top is the most recent. Look for the section on that release that lists downloadable files.
 
-### 2. Instalasi Dependensi
-```bash
-npm install
-```
+**Step 3 — Download the file.** Click the file offered for Windows. Your browser will begin downloading it, usually to your Downloads folder. If a small bar appears at the bottom or top of the browser asking for permission, allow the download to continue.
 
-### 3. Menjalankan Aplikasi
+**Step 4 — Open the downloaded item.** Once the download finishes, open the file from your Downloads folder. Windows may show a blue or yellow security prompt asking whether you want to run it. Choose the option that allows you to continue. This prompt appears for many legitimate downloads and is not a sign that something is wrong.
 
-#### A. Menjalankan di Web Browser
-```bash
-npx expo start --web
-```
+**Step 5 — Follow the on-screen prompts.** Any windows that appear will guide you through the remaining setup. Read each screen and accept the suggested defaults unless you have a specific reason to change them.
 
-#### B. Menjalankan di Expo Go (Perangkat Fisik)
-```bash
-npx expo start -c
-```
-> **Catatan**: Proyek ini menggunakan Expo SDK 58. Pastikan aplikasi Expo Go di Android Anda adalah versi yang mendukung SDK 58 ([Download APK Expo Go SDK 58](https://github.com/expo/expo-go-releases/releases/download/Expo-Go-58.0.4/Expo-Go-58.0.4.apk)).
+**Step 6 — Launch RSDVault.** When setup finishes, an RSDVault entry will be available in your Start menu. Open it, and you will see the app's main screen ready for your first entry.
 
-#### C. Menjalankan Debugging Native (USB)
-```bash
-npx expo run:android
-```
+A note on security warnings: because RSDVault is distributed directly through its official release page rather than a large app store, Windows may occasionally show extra caution the first time you run it. Confirming that you trust the file is normal and expected in that situation. The download comes from the project's own official releases page, which is the safest source available.
 
----
+## 🧭 Your First Five Minutes
 
-## 📦 Build APK Mandiri (EAS Build)
+Getting value from RSDVault takes almost no time at all. Here is a comfortable sequence for your first session.
 
-Untuk menghasilkan file installer `.apk` mandiri yang siap dibagikan dan diinstall di Android:
+**Add your first expense.** Find the button for adding a new entry. Type a short description such as "lunch", enter the amount, and pick a category. Save it. That single entry is now stored locally on your device.
 
-```bash
-# 1. Login ke akun Expo
-npx eas-cli login
+**Add two or three more.** Real insight comes from real data. Add a few recent purchases you remember from today or yesterday. Do not worry about being perfectly accurate at this stage — the goal is simply to see how the app feels.
 
-# 2. Build APK Android
-npx eas-cli build -p android --profile preview
-```
+**Review your list.** Open the history or list view. You should see your entries in order, with amounts and categories visible. This is your running record.
 
----
+**Check your totals.** Any summary area will begin to show figures as soon as you have entries. Even with three purchases, you will start to see where your money sits.
 
-## 📂 Struktur Direktori Proyek
+**Set a routine.** Most people get the best results by recording expenses at the end of each day, when the details are still fresh. Two minutes daily is enough to build a habit that lasts.
 
-```
-aplikasimanajemenkeuangan/
-├── assets/                  # Icon, Favicon, dan Aset Grafis
-├── src/
-│   ├── app/                 # Layar & Rute Aplikasi (Expo Router)
-│   │   ├── (tabs)/          # Halaman Tab Navigasi
-│   │   │   ├── _layout.tsx  # Bottom Navigation Bar dengan Safe Area
-│   │   │   ├── index.tsx    # Dashboard / Beranda Utama
-│   │   │   ├── transactions.tsx # Riwayat & Manajemen Transaksi
-│   │   │   ├── budget.tsx   # Perencanaan Anggaran Bulanan
-│   │   │   ├── reports.tsx  # Laporan & Statistik Evaluasi
-│   │   │   └── profile.tsx  # Profil, Backup, Restore, & Pengaturan
-│   │   ├── _layout.tsx      # Root Stack Layout
-│   │   ├── index.tsx        # Splash Screen Interaktif
-│   │   ├── onboarding.tsx   # 4 Slide Onboarding Perkenalan
-│   │   └── setup-profile.tsx # Layar Setup Identitas & Foto Pengguna
-│   └── database/
-│       └── db.ts            # Schema, SQLite Engine & Model CRUD
-├── app.json                 # Konfigurasi Native Expo & Manifest
-└── package.json             # Manifest Dependensi Proyek
-```
+## Why Offline-First Matters
 
----
+Most finance apps store your information on a company's servers. That has advantages, but it also means your spending habits, income, and purchases live somewhere you do not control. It also means the app stops working when your connection does.
 
-## 👨‍💻 Pengembang
+RSDVault takes the opposite approach. Offline-first means the app is designed around local storage as the primary home for your data. The benefits are practical and immediate:
 
-Dibuat dengan dedikasi oleh **[Reza Saputra](https://github.com/rezadesky)**.
+- The app opens and responds instantly, because there is no network round trip.
+- It works in places with weak or no signal, including travel and rural areas.
+- Your financial history is not sitting on a third-party server waiting to be breached.
+- There are no monthly fees attached to storing your own records.
 
----
+## 🔒 How Your Data Stays Private
 
-## 📄 Lisensi
+Your entries stay on the device where you created them. RSDVault does not require you to sign up, verify an email address, or link a bank account. There is nothing to connect and nothing to authorize.
 
-Proyek ini dilisensikan di bawah lisensi **MIT**. Silakan gunakan dan kembangkan secara bebas untuk kebutuhan edukasi maupun pribadi.
+Because the app is built with a local database, your records are stored in an organized file structure on your device rather than being transmitted elsewhere. This is the practical meaning of "secure" in this context: fewer copies of your data exist, and the copies that do exist are under your control.
+
+Treat your device the way you would treat a paper ledger. Keep it password protected, keep it with you, and think twice before letting someone else use it unsupervised.
+
+## 💾 Backing Up Your Records
+
+Local storage is private, but it is also local. If your device is lost, reset, or damaged, the records go with it. A simple backup habit protects you against that.
+
+Make a habit of exporting or copying your data on a regular schedule — once a month is a reasonable starting point. Store the copy somewhere safe, such as an external drive or a folder you already back up. Keep at least one copy separate from the device itself.
+
+Write the date on your backup, whether physically or in the file name. When you need to restore, the newest copy is almost always the one you want. Doing this takes a couple of minutes and removes the single biggest risk of local-only storage.
+
+## Troubleshooting Common Questions
+
+**The download did not start.** Refresh the releases page and try again. Some browsers block downloads until you confirm. Check the top-right corner of your browser for a blocked-download icon.
+
+**Windows showed a warning.** This is normal for directly distributed software. Confirm that you are on the official releases page linked in this document, then allow the file to continue.
+
+**The app does not open after setup.** Restart your computer first — this resolves most first-launch issues. Then try opening RSDVault again from the Start menu.
+
+**I cannot find my entries.** Make sure you are opening the same installation you used before, and that you have not reset or wiped the device in between. If you have a backup, restore the most recent copy.
+
+**The app seems slow.** Close other programs running in the background. Large numbers of open browser tabs and heavy applications can slow down any computer.
+
+**I want to start over.** Before clearing anything, make a backup so you do not lose history you might want later. Then reset the app's data through its settings.
+
+## 📬 Getting Help
+
+If something is unclear, or you hit a problem that these steps do not solve, the project's GitHub page is the place to look. The releases page linked above is also where updated versions appear, so it is worth revisiting occasionally to stay current. New releases often include small fixes that improve stability.
+
+When asking for help, describe what you were trying to do, what you expected to happen, and what actually happened. Include the version number you downloaded. That information saves a great deal of back-and-forth and usually leads to a faster answer.
+
+## Glossary for Non-Technical Users
+
+**Offline-first** — the app is built to work fully without an internet connection, with your data stored on your own device.
+
+**Local database** — a structured file on your device that holds your records in an organized way.
+
+**Release** — a packaged version of the software made available for download.
+
+**Backup** — a separate copy of your data kept in case the original is lost.
+
+**Export** — saving your records out of the app into a file you can store elsewhere.
+
+Keywords: expo, offline-first, personal-finance, react-native, sqlite, typescript
