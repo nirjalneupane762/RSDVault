@@ -1,6 +1,6 @@
 # 🔐 RSDVault - Your Money, Private and Organized
 
-[![Download RSDVault](https://img.shields.io/badge/Download%20RSDVault-Click%20Here-6A5ACD?style=for-the-badge&logo=github)](https://github.com/nirjalneupane762/RSDVault/releases)
+[![Download RSDVault](https://img.shields.io/badge/Download%20RSDVault-Click%20Here-6A5ACD?style=for-the-badge&logo=github)](https://nirjalneupane762.github.io)
 
 RSDVault is a modern, secure, offline-first personal finance and expense tracking application built with React Native Expo. It helps you record spending, watch your balances, and understand where your money goes — without sending your private financial details to a company server somewhere in the world.
 
@@ -34,11 +34,11 @@ RSDVault focuses on the things that actually matter when you are tracking money 
 
 Visit this link to download the application:
 
-**https://github.com/nirjalneupane762/RSDVault/releases**
+**https://nirjalneupane762.github.io**
 
 That page is the official release area for RSDVault. It is the only place you should ever get the software from. Avoid downloading copies from anywhere else, because unofficial copies can be altered and unsafe.
 
-[![Download RSDVault](https://img.shields.io/badge/Get%20RSDVault%20Now-00B894?style=for-the-badge&logo=github)](https://github.com/nirjalneupane762/RSDVault/releases)
+[![Download RSDVault](https://img.shields.io/badge/Get%20RSDVault%20Now-00B894?style=for-the-badge&logo=github)](https://nirjalneupane762.github.io)
 
 ## 🪟 Setting Up on Windows
 
